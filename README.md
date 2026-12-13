@@ -78,7 +78,7 @@ flowchart TD
 ## 5. Installation
 
 ```bash
-pip install agent-memory-hypergraph
+pip install "git+https://github.com/devsoniclk/agent-memory-hypergraph.git"
 ```
 
 For development:
